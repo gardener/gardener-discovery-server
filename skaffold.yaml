@@ -13,8 +13,6 @@ build:
             template: '{{.EFFECTIVE_VERSION}}'
         - name: sha
           inputDigest: {}
-  insecureRegistries:
-    - registry.local.gardener.cloud:5001
   artifacts:
     - image: local-skaffold/discovery-server
       ko:
