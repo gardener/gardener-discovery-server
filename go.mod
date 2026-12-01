@@ -3,9 +3,9 @@ module github.com/gardener/gardener-discovery-server
 go 1.26.8
 
 require (
-	github.com/gardener/gardener v1.155.0
-	github.com/gardener/gardener/hack/tools v1.155.0
-	github.com/gardener/gardener/pkg/apis v1.154.0
+	github.com/gardener/gardener v1.155.2
+	github.com/gardener/gardener/hack/tools v1.155.2
+	github.com/gardener/gardener/pkg/apis v1.155.2
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/go-logr/logr v1.4.4
 	github.com/google/uuid v1.6.0
@@ -75,7 +75,7 @@ require (
 	github.com/gardener/cert-management v0.23.0 // indirect
 	github.com/gardener/etcd-druid/api v0.39.2 // indirect
 	github.com/gardener/machine-controller-manager v0.63.1 // indirect
-	github.com/gardener/pvc-autoscaler v0.3.2 // indirect
+	github.com/gardener/pvc-autoscaler v0.3.3 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-logr/zapr v1.3.0 // indirect
 	github.com/go-openapi/errors v0.22.8 // indirect
