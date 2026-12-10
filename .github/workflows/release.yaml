@@ -8,6 +8,7 @@ on:
           - bump-minor
           - bump-patch
 
+permissions: {}
 
 jobs:
   build:
@@ -17,7 +18,6 @@ jobs:
     secrets: inherit
     permissions:
       contents: read
-      packages: write
       id-token: write
 
   release-to-github-and-bump:
@@ -27,7 +27,6 @@ jobs:
     secrets: inherit
     permissions:
       contents: write
-      packages: write
       id-token: write
     with:
       release-commit-target: branch
