@@ -6,6 +6,8 @@ on:
       - 'release-v*'
   pull_request:
 
+permissions: {}
+
 jobs:
   build:
     uses: ./.github/workflows/build.yaml
@@ -24,3 +26,5 @@ jobs:
     permissions:
       id-token: write
       contents: write
+    with:
+      validate-access: ${{ github.event_name != 'pull_request' && 'auto' || 'skip' }}
